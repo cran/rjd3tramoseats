@@ -1,7 +1,7 @@
 Type: Package
 Package: rjd3tramoseats
 Title: Seasonal Adjustment with TRAMO-SEATS in 'JDemetra+' 3.x
-Version: 3.9.0
+Version: 3.10.0
 Authors@R: c(
     person("Jean", "Palate", , "palatejean@gmail.com", role = "aut"),
     person("Alain", "Quartier-la-Tente", , "alain.quartier@yahoo.fr", role = "aut",
@@ -22,19 +22,20 @@ URL: https://github.com/rjdverse/rjd3tramoseats,
         https://rjdverse.github.io/rjd3tramoseats/
 BugReports: https://github.com/rjdverse/rjd3tramoseats/issues
 Depends: R (>= 4.1.0)
-Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.6), rjd3toolkit (>= 3.9.0),
-        RProtoBuf (>= 0.4.25), stats, utils
+Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.7), rjd3toolkit (>=
+        3.10.0), RProtoBuf (>= 0.4.25), stats, utils
 Suggests: spelling
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Language: en-GB
 SystemRequirements: Java (>= 21)
-Collate: 'deprecated.R' 'print.R' 'utils.R' 'tramoseats_rslts.R'
-        'tramoseats_spec.R' 'revisions.R' 'rjd3tramoseats-package.R'
-        'seats.R' 'seats_spec.R' 'tramo_generic.R' 'tramo_outliers.R'
-        'tramo_spec.R' 'tramoseats.R' 'zzz.R'
+Collate: 'deprecated.R' 'options.R' 'print.R' 'utils.R'
+        'tramoseats_rslts.R' 'tramoseats_spec.R' 'revisions.R'
+        'rjd3tramoseats-package.R' 'seats.R' 'seats_spec.R'
+        'tramo_generic.R' 'tramo_outliers.R' 'tramo_spec.R'
+        'tramoseats.R' 'zzz.R'
 NeedsCompilation: no
-Packaged: 2026-09-22 09:37:46 UTC; SHT3RT
+Packaged: 2026-12-16 09:55:06 UTC; SHT3RT
 Author: Jean Palate [aut],
   Alain Quartier-la-Tente [aut] (ORCID:
     <https://orcid.org/0000-0001-7890-3857>),
@@ -43,4 +44,4 @@ Author: Jean Palate [aut],
   Eulalie Delaune [aut]
 Maintainer: Tanguy Barthelemy <timeserieswithjdemetraandr@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-09-22 10:00:02 UTC
+Date/Publication: 2026-12-16 12:50:02 UTC
